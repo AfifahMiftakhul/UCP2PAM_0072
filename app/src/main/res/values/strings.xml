@@ -1,3 +1,37 @@
+
 <resources>
-    <string name="app_name">ucp2</string>
+    <string name="app_name">TernakKU</string>
+
+    <string name="app_description">Aplikasi Manajemen Peternakan</string>
+
+    <string name="login">Login</string>
+    <string name="register">Registrasi</string>
+    <string name="logout">Keluar</string>
+
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+
+    <string name="home">Beranda</string>
+    <string name="catalog">Katalog Ternak</string>
+    <string name="add_animal">Tambah Hewan</string>
+    <string name="detail_animal">Detail Hewan</string>
+    <string name="edit_animal">Edit Hewan</string>
+
+    <string name="animal_name">Nama Hewan</string>
+    <string name="animal_type">Jenis Hewan</string>
+    <string name="birth_date">Tanggal Lahir</string>
+    <string name="price">Harga</string>
+    <string name="status">Status</string>
+    <string name="available">Tersedia</string>
+    <string name="sold">Terjual</string>
+
+    <string name="save">Simpan</string>
+    <string name="update">Simpan Perubahan</string>
+    <string name="delete">Hapus</string>
+    <string name="back">Kembali</string>
+
+    <string name="empty_catalog">Belum ada data hewan</string>
+    <string name="required_fields">Semua data wajib diisi</string>
+    <string name="connection_error">Tidak dapat terhubung ke server</string>
 </resources>
