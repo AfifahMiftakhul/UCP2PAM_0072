@@ -51,8 +51,7 @@ interface ServiceApiTernak {
 
     companion object {
 
-        private const val BASE_URL =
-            "http://192.168.1.9:3000/api/v1/"
+        private const val BASE_URL = "http://192.168.1.6:3000/api/v1/"
 
 
         fun create(): ServiceApiTernak {
